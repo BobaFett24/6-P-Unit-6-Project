@@ -7,11 +7,46 @@ void setup() {
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
-  fill(255,255,255);
+  fill(255,255,255,0);
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
+
+//ground
+
+
+ //torso 
+ellipse(232,180,290,150);
+
+//neck and head
+ellipse(105,135,90,150);//neck
+ellipse(103,83,90,90);//head
+
+//thigh
+ellipse(336,206,90,100);
+
+//legs
+line(106,214,104,310);//left leg
+line(156,218,162,317);//right leg
+line(351,246,345,315);//back right
+line(301,240,291,301);//back left
+
+//Feet 
+ellipse(95,314,23,15);//left foot
+ellipse(153,320,23,15);//left foot
+ellipse(336,321,23,15);//back right
+ellipse(284,305,23,15);//back left
+
+
+//ears
+triangle()
+
+//white markings
+
+//face
+ellipse(103,106,30,40);//snout
+
+
 
   
 
